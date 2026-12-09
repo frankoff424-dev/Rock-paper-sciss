@@ -4,7 +4,7 @@ function getComputerChoice() {
 }
 
 function getHumanChoice() {
-    let input = prompt("rock paper or scissors");
+    let input = prompt("rock paper or scissors And check results in Console");
     return input.toLowerCase().trim(); //handle typo and cancel
 }
 
