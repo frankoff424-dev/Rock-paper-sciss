@@ -44,11 +44,11 @@ function playGame() {
     playRound(getHumanChoice(), getComputerChoice());
 
     if (humanScore === computerScore) {
-        console.log(`After 5 rounds its a Tie. You had ${humanScore} and computer had ${computerScore}`)
+        console.log(`After 5 rounds its a Tie. You had ${humanScore} and computer had ${computerScore}. At least you did not lose.`)
     } else if (humanScore > computerScore) {
         console.log(`After 5 rounds You won. You had ${humanScore} and computer had ${computerScore}`)
     } else {
-        console.log(`After 5 rounds You lost: you had ${humanScore} and computer had ${computerScore}`)
+        console.log(`After 5 rounds You lost: you had ${humanScore} and computer had ${computerScore}. Next Time.q`)
     }
 
 }
