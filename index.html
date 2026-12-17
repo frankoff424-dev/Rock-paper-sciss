@@ -5,9 +5,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            background-color: blanchedalmond;
+        }
+
+        #container {
+            text-align: center;
+        }
+
+        button {
+            font-size: large;
+            padding: 5px;
+            margin: 10px;
+            background-color: rgb(107, 179, 247);
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+
+        }
+
+        button:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            filter: saturate(60%);
+            box-shadow: none;
+        }
+
+        h3 {
+            font-weight: 500;
+        }
+
+        span {
+            margin-right: 10px;
+        }
+    </style>
 </head>
 
 <body>
+    <div id="container">
+        <h1>Rock Paper Scissors First to 5 Wins </h1>
+        <button id="rock">Rock</button>
+        <button id="paper">Paper</button>
+        <button id="scissors">Scissors</button>
+    </div>
+
+
+
     <script src="index.js"></script>
 </body>
 
